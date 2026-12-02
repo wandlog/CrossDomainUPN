@@ -1,0 +1,4 @@
+numpy>=1.24
+Pillow>=9
+pycocotools>=2.0.6
+mmengine>=0.8
